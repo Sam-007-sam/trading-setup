@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-03",
+ "windowLabel": "Thu 03 Dec 2026, refreshed 06:37 AM IST. Covers the previous close to now",
+ "bias": {
+  "score": 0.22,
+  "label": "Mildly positive",
+  "summary": "Rule-based read: risk assets moved +0.44% on average overnight and Brent moved -2.07%. Add an Anthropic API key for a written analysis with news."
+ },
+ "keyStats": [
+  {
+   "label": "GIFT Nifty (pre-open)",
+   "value": "—",
+   "dir": "flat"
+  },
+  {
+   "label": "Nifty 50 close",
+   "value": "25,893.25",
+   "change": "-0.98%",
+   "dir": "down"
+  },
+  {
+   "label": "Bank Nifty close",
+   "value": "64,168.05",
+   "change": "-0.96%",
+   "dir": "down"
+  },
+  {
+   "label": "India VIX",
+   "value": "15.77",
+   "change": "-2.41%",
+   "dir": "up"
+  },
+  {
+   "label": "FII net (02-Dec-2026)",
+   "value": "₹1,288 cr",
+   "change": "DII ₹+2,268 cr",
+   "dir": "up"
+  },
+  {
+   "label": "USD/INR",
+   "value": "92.97",
+   "change": "+0.48%",
+   "dir": "down"
+  },
+  {
+   "label": "Brent crude",
+   "value": "92.83",
+   "change": "-2.07%",
+   "dir": "up"
+  },
+  {
+   "label": "US 10Y yield",
+   "value": "5.076",
+   "change": "+0.44%",
+   "dir": "down"
+  }
+ ],
+ "global": [
+  {
+   "group": "US (last close)",
+   "name": "Dow Jones",
+   "value": "51,257.32",
+   "chg": 0.63
+  },
+  {
+   "group": "US (last close)",
+   "name": "S&P 500",
+   "value": "7,401.26",
+   "chg": -0.04
+  },
+  {
+   "group": "US (last close)",
+   "name": "Nasdaq Composite",
+   "value": "24,689.01",
+   "chg": -0.45
+  },
+  {
+   "group": "US (last close)",
+   "name": "CBOE VIX",
+   "value": "18.38",
+   "chg": -4.57
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Nikkei 225",
+   "value": "60,965",
+   "chg": 1.01
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Hang Seng",
+   "value": "22,801",
+   "chg": -0.44
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Kospi",
+   "value": "5,396",
+   "chg": 2.11
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Shanghai",
+   "value": "3,653",
+   "chg": -0.58
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "ASX 200",
+   "value": "9,130",
+   "chg": 1.46
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "DAX",
+   "value": "25,558.80",
+   "chg": 0.73
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "FTSE 100",
+   "value": "10,785.40",
+   "chg": 0.84
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Brent crude ($/bbl)",
+   "value": "92.83",
+   "chg": -2.07
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "WTI crude ($/bbl)",
+   "value": "87.22",
+   "chg": 0.94
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Gold ($/oz)",
+   "value": "3,666",
+   "chg": 1.06
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US dollar index",
+   "value": "104.88",
+   "chg": 0.15
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "USD/INR",
+   "value": "92.97",
+   "chg": 0.48
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US 10Y yield (%)",
+   "value": "5.076",
+   "chg": 0.44
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Bitcoin ($)",
+   "value": "59,237",
+   "chg": -0.64
+  }
+ ],
+ "globalNote": "Asia levels are early-morning readings and keep moving until their close.",
+ "india": {
+  "recap": "Nifty 50 closed at 25,893.25 (-0.98%) on 2026-12-01, and Bank Nifty at 64,168.05 (-0.96%). 0 of 10 sector indices rose; FMCG led (-0.01%) and Auto lagged (-1.96%).",
+  "sectors": [
+   {
+    "name": "FMCG",
+    "chg": -0.01
+   },
+   {
+    "name": "Energy",
+    "chg": -0.16
+   },
+   {
+    "name": "Pharma",
+    "chg": -0.37
+   },
+   {
+    "name": "IT",
+    "chg": -0.45
+   },
+   {
+    "name": "Metal",
+    "chg": -0.63
+   },
+   {
+    "name": "Financial Svcs",
+    "chg": -0.75
+   },
+   {
+    "name": "Bank",
+    "chg": -0.96
+   },
+   {
+    "name": "PSU Bank",
+    "chg": -1.26
+   },
+   {
+    "name": "Realty",
+    "chg": -1.67
+   },
+   {
+    "name": "Auto",
+    "chg": -1.96
+   }
+  ],
+  "gainers": [],
+  "losers": []
+ },
+ "flows": {
+  "dii": 2268.03,
+  "fii": 1288.4,
+  "date": "02-Dec-2026"
+ },
+ "levels": {
+  "support": [
+   25813,
+   25732
+  ],
+  "resistance": [
+   26025,
+   26158
+  ],
+  "note": "Classic pivot levels from the last session (pivot 25,945). See the Indicators tab for the full picture."
+ },
+ "options": {
+  "asOf": "06:37 AM IST, 03 Dec",
+  "nifty": {
+   "pcr": 0.68,
+   "maxPain": 25700,
+   "callWall": 27000,
+   "putWall": 25000,
+   "expiry": "08-Dec-2026"
+  },
+  "banknifty": {
+   "pcr": 0.92,
+   "maxPain": 63800,
+   "callWall": 66000,
+   "putWall": 65000,
+   "expiry": "29-Dec-2026"
+  }
+ },
+ "news": [
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Global Market Today: Asian stocks post modest gains, oil advances",
+   "body": "The rotation out of tech shares left the Nasdaq 100 Index 0.6% lower on Wednesday, while the S&amp;P 500 was little changed. Caution persisted in early Asian trading as US equity-index futures declined after Salesforce I"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Why Warren Buffett largely stayed away from India's booming economy",
+   "body": "Warren Buffet's relationship with India's economy was largely limited throughout his career to limited investments and one visit. He made a notable $300 million investment in Paytm, which eventually incurred losses for B"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
+   "body": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after VinFast reported net"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
+   "body": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India’s anti-money laundering laws. The company reportedly failed to meet ess"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
+   "body": "On Wednesday, the government approved urban infrastructure projects exceeding Rs 6,100 crore across six states, including Tamil Nadu and Andhra Pradesh. These projects encompass various urban initiatives, such as redevel"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+   "body": " Grasim Industries, Bharti Airtel, Nestle India, Maruti Suzuki and HCL Technologies were the biggest Nifty gainers, while losers included Sun Pharma, BPCL, Reliance Industries, MM and Hindalco Industries"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+   "body": " Analysts expect the market to maintain the bullish undertone as elections and corporate earnings season continue"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
+   "body": " Broader markets outperformed benchmarks, with the BSE Midcap and BSE Smallcap rising up to 0.9 percent"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+   "body": " India VIX, which measures near-term volatility saw a sharp fall of 18 percent to trade around 10.42"
+  }
+ ],
+ "watch": [],
+ "watchNotes": {},
+ "events": [],
+ "sources": [
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com"
+  },
+  {
+   "name": "NSE India",
+   "url": "https://www.nseindia.com"
+  }
+ ],
+ "compiledNote": "Generated automatically at 06:37 AM IST."
+}
