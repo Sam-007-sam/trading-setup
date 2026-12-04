@@ -32,8 +32,8 @@
   "entryPrice": 63697.8,
   "entryOrderId": "paper-f9c9282c",
   "stopOrderId": "paper-stop",
-  "lastIndex": 64181.44921875,
-  "unrealized": 13963.75
+  "lastIndex": 64151.75,
+  "unrealized": 13072.89
  },
  "trades": [],
  "realized": 0.0,
