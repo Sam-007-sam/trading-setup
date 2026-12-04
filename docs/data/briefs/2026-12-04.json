@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-04",
+ "windowLabel": "Fri 04 Dec 2026, refreshed 09:06 AM IST. Covers the previous close to now",
+ "bias": {
+  "score": -0.29,
+  "label": "Mildly negative",
+  "summary": "Rule-based read: risk assets moved -0.58% on average overnight and Brent moved -6.03%. Add an Anthropic API key for a written analysis with news."
+ },
+ "keyStats": [
+  {
+   "label": "GIFT Nifty (pre-open)",
+   "value": "—",
+   "dir": "flat"
+  },
+  {
+   "label": "Nifty 50 close",
+   "value": "25,648.50",
+   "change": "-0.08%",
+   "dir": "down"
+  },
+  {
+   "label": "Bank Nifty close",
+   "value": "63,275.70",
+   "change": "-0.80%",
+   "dir": "down"
+  },
+  {
+   "label": "India VIX",
+   "value": "15.31",
+   "change": "-4.91%",
+   "dir": "up"
+  },
+  {
+   "label": "FII net (03-Dec-2026)",
+   "value": "₹-1,096 cr",
+   "change": "DII ₹+18 cr",
+   "dir": "down"
+  },
+  {
+   "label": "USD/INR",
+   "value": "92.94",
+   "change": "-0.05%",
+   "dir": "up"
+  },
+  {
+   "label": "Brent crude",
+   "value": "89.58",
+   "change": "-6.03%",
+   "dir": "up"
+  },
+  {
+   "label": "US 10Y yield",
+   "value": "5.076",
+   "change": "-0.00%",
+   "dir": "flat"
+  }
+ ],
+ "global": [
+  {
+   "group": "US (last close)",
+   "name": "Dow Jones",
+   "value": "51,156.87",
+   "chg": -0.2
+  },
+  {
+   "group": "US (last close)",
+   "name": "S&P 500",
+   "value": "7,405.98",
+   "chg": 0.06
+  },
+  {
+   "group": "US (last close)",
+   "name": "Nasdaq Composite",
+   "value": "24,773.02",
+   "chg": 0.34
+  },
+  {
+   "group": "US (last close)",
+   "name": "CBOE VIX",
+   "value": "18.46",
+   "chg": 0.44
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Nikkei 225",
+   "value": "61,257",
+   "chg": -0.57
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Hang Seng",
+   "value": "22,375",
+   "chg": -0.72
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Kospi",
+   "value": "5,408",
+   "chg": -2.0
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Shanghai",
+   "value": "3,620",
+   "chg": -1.2
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "ASX 200",
+   "value": "9,177",
+   "chg": 0.61
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "DAX",
+   "value": "25,812.68",
+   "chg": 0.04
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "FTSE 100",
+   "value": "10,926.50",
+   "chg": 0.02
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Brent crude ($/bbl)",
+   "value": "89.58",
+   "chg": -6.03
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "WTI crude ($/bbl)",
+   "value": "83.74",
+   "chg": -3.74
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Gold ($/oz)",
+   "value": "3,719",
+   "chg": 1.08
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US dollar index",
+   "value": "105.05",
+   "chg": 0.2
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "USD/INR",
+   "value": "92.94",
+   "chg": -0.05
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US 10Y yield (%)",
+   "value": "5.076",
+   "chg": -0.0
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Bitcoin ($)",
+   "value": "52,459",
+   "chg": -10.89
+  }
+ ],
+ "globalNote": "Asia levels are early-morning readings and keep moving until their close.",
+ "india": {
+  "recap": "Nifty 50 closed at 25,648.50 (-0.08%) on 2026-12-03, and Bank Nifty at 63,275.70 (-0.80%). 2 of 10 sector indices rose; Pharma led (+0.94%) and PSU Bank lagged (-1.76%).",
+  "sectors": [
+   {
+    "name": "Pharma",
+    "chg": 0.94
+   },
+   {
+    "name": "Energy",
+    "chg": 0.33
+   },
+   {
+    "name": "Financial Svcs",
+    "chg": -0.08
+   },
+   {
+    "name": "FMCG",
+    "chg": -0.22
+   },
+   {
+    "name": "Auto",
+    "chg": -0.25
+   },
+   {
+    "name": "Realty",
+    "chg": -0.51
+   },
+   {
+    "name": "Metal",
+    "chg": -0.61
+   },
+   {
+    "name": "IT",
+    "chg": -0.77
+   },
+   {
+    "name": "Bank",
+    "chg": -0.8
+   },
+   {
+    "name": "PSU Bank",
+    "chg": -1.76
+   }
+  ],
+  "gainers": [],
+  "losers": []
+ },
+ "flows": {
+  "dii": 18.03,
+  "fii": -1096.08,
+  "date": "03-Dec-2026"
+ },
+ "levels": {
+  "support": [
+   25480,
+   25310
+  ],
+  "resistance": [
+   25819,
+   25989
+  ],
+  "note": "Classic pivot levels from the last session (pivot 25,650). See the Indicators tab for the full picture."
+ },
+ "options": {
+  "asOf": "09:06 AM IST, 04 Dec",
+  "nifty": {
+   "pcr": 0.76,
+   "maxPain": 25700,
+   "callWall": 27000,
+   "putWall": 25000,
+   "expiry": "08-Dec-2026"
+  },
+  "banknifty": {
+   "pcr": 0.87,
+   "maxPain": 63600,
+   "callWall": 66000,
+   "putWall": 65000,
+   "expiry": "29-Dec-2026"
+  }
+ },
+ "news": [
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "HDFC Life among 4 stocks closing below 200-DMA",
+   "body": "Four Nifty500 stocks closed below their respective 200-day moving averages (DMA) on December 3, according to StockEdge’s technical scan. Trading below the 200-DMA is generally considered a bearish signal, indicating weak"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "KKR-backed InCred Holdings seeks $1 billion valuation in India IPO",
+   "body": "InCred Holdings has announced a price band for its IPO, seeking a valuation up to $1.02 billion. The IPO subscription will run from December 9 to December 11, with anchor investor bidding on December 8. Additionally, InC"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+   "body": "The dollar has surged to a 21-month peak, fueled by aggressive tightening expectations from the US and heightened demand for safe-haven assets. Strong performance against the euro and sterling is pushing the yen toward a"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Gold little changed ahead of US payrolls data",
+   "body": "Gold prices have stabilized following a significant increase, fueled by safe-haven demand amidst a sharp drop in cryptocurrency values. Investors are watchfully anticipating the forthcoming US nonfarm payrolls report, wh"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
+   "body": "On Friday, oil prices exhibited minimal shifts as growing US crude and fuel stockpiles helped calm the market. The US Energy Information Administration indicated a rise in crude inventories and refinery output, impacting"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+   "body": " Grasim Industries, Bharti Airtel, Nestle India, Maruti Suzuki and HCL Technologies were the biggest Nifty gainers, while losers included Sun Pharma, BPCL, Reliance Industries, MM and Hindalco Industries"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+   "body": " Analysts expect the market to maintain the bullish undertone as elections and corporate earnings season continue"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
+   "body": " Broader markets outperformed benchmarks, with the BSE Midcap and BSE Smallcap rising up to 0.9 percent"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+   "body": " India VIX, which measures near-term volatility saw a sharp fall of 18 percent to trade around 10.42"
+  }
+ ],
+ "watch": [],
+ "watchNotes": {},
+ "events": [],
+ "sources": [
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com"
+  },
+  {
+   "name": "NSE India",
+   "url": "https://www.nseindia.com"
+  }
+ ],
+ "compiledNote": "Generated automatically at 09:06 AM IST."
+}
