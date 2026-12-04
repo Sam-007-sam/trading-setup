@@ -14,29 +14,36 @@
   "quizWrong": []
  },
  "suggestions": {},
- "position": {
-  "id": "492c44c5",
-  "market": "banknifty",
-  "name": "Nifty Bank",
-  "side": 1,
-  "qty": 30,
-  "instrument": "futures",
-  "entryIndex": 63697.8,
-  "stop": 63697.8,
-  "initialStop": 63081.35,
-  "target": 64930.7,
-  "risk": 616.4500000000044,
-  "trailed": true,
-  "entryTime": "2026-12-04T10:26:23.550064+05:30",
-  "mode": "paper",
-  "entryPrice": 63697.8,
-  "entryOrderId": "paper-f9c9282c",
-  "stopOrderId": "paper-stop",
-  "lastIndex": 64151.55,
-  "unrealized": 13066.89
- },
- "trades": [],
- "realized": 0.0,
+ "position": null,
+ "trades": [
+  {
+   "id": "492c44c5",
+   "market": "banknifty",
+   "name": "Nifty Bank",
+   "side": 1,
+   "qty": 30,
+   "instrument": "futures",
+   "entryIndex": 63697.8,
+   "stop": 63697.8,
+   "initialStop": 63081.35,
+   "target": 64930.7,
+   "risk": 616.4500000000044,
+   "trailed": true,
+   "entryTime": "2026-12-04T10:26:23.550064+05:30",
+   "mode": "paper",
+   "entryPrice": 63697.8,
+   "entryOrderId": "paper-f9c9282c",
+   "stopOrderId": "paper-stop",
+   "lastIndex": 64234.65,
+   "unrealized": 15559.56,
+   "exitIndex": 64234.65,
+   "exitPrice": 64234.65,
+   "exitTime": "2026-12-04T15:15:02.181261+05:30",
+   "why": "3:15 PM square-off",
+   "pnl": 15559.56
+  }
+ ],
+ "realized": 15559.56,
  "locked": null,
  "log": [
   {
@@ -58,6 +65,10 @@
   {
    "t": "10:49:45",
    "msg": "Up 1R: stop moved to break-even (63,697.80). This trade can no longer lose beyond charges and slippage."
+  },
+  {
+   "t": "15:15:02",
+   "msg": "Exited Nifty Bank (3:15 PM square-off) at index 64,234.65: +\u20b915,560 after estimated charges. Day so far: \u20b915,560."
   }
  ],
  "answers": {

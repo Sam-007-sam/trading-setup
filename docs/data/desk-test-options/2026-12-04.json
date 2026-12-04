@@ -14,36 +14,43 @@
   "quizWrong": []
  },
  "suggestions": {},
- "position": {
-  "id": "f9baf029",
-  "market": "nifty50",
-  "name": "Nifty 50",
-  "side": 1,
-  "qty": 65,
-  "instrument": "option",
-  "entryIndex": 25775.05,
-  "stop": 25633.45,
-  "initialStop": 25633.45,
-  "target": 26058.25,
-  "risk": 141.59999999999854,
-  "trailed": false,
-  "entryTime": "2026-12-04T10:46:43.747911+05:30",
-  "mode": "paper",
-  "option": {
-   "kind": "CE",
-   "strike": 25800,
-   "daysToExpiry": 4.5,
-   "vix": 15.5600004196167,
-   "delta": 0.5
-  },
-  "entryPrice": 175.53494105445134,
-  "entryOrderId": "paper-623c150d",
-  "stopOrderId": "paper-stop",
-  "lastIndex": 25712.4,
-  "unrealized": -2233.93
- },
- "trades": [],
- "realized": 0.0,
+ "position": null,
+ "trades": [
+  {
+   "id": "f9baf029",
+   "market": "nifty50",
+   "name": "Nifty 50",
+   "side": 1,
+   "qty": 65,
+   "instrument": "option",
+   "entryIndex": 25775.05,
+   "stop": 25633.45,
+   "initialStop": 25633.45,
+   "target": 26058.25,
+   "risk": 141.59999999999854,
+   "trailed": false,
+   "entryTime": "2026-12-04T10:46:43.747911+05:30",
+   "mode": "paper",
+   "option": {
+    "kind": "CE",
+    "strike": 25800,
+    "daysToExpiry": 4.5,
+    "vix": 15.5600004196167,
+    "delta": 0.5
+   },
+   "entryPrice": 175.53494105445134,
+   "entryOrderId": "paper-623c150d",
+   "stopOrderId": "paper-stop",
+   "lastIndex": 25731.7,
+   "unrealized": -1690.35,
+   "exitIndex": 25731.7,
+   "exitPrice": 150.63890084221202,
+   "exitTime": "2026-12-04T15:15:02.286260+05:30",
+   "why": "3:15 PM square-off",
+   "pnl": -1690.68
+  }
+ ],
+ "realized": -1690.68,
  "locked": null,
  "log": [
   {
@@ -65,6 +72,10 @@
   {
    "t": "10:46:43",
    "msg": "Entered long Nifty 50: 65 25800 CE @ \u20b9175.53. Stop 25,633.45, target 26,058.25 (index levels)."
+  },
+  {
+   "t": "15:15:02",
+   "msg": "Exited Nifty 50 (3:15 PM square-off) at index 25,731.70: \u2212\u20b91,691 after estimated charges. Day so far: \u20b9-1,691."
   }
  ],
  "answers": {
