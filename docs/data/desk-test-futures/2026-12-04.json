@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-04",
+ "profile": {
+  "allowed": true,
+  "mode": "paper",
+  "capital": 500000,
+  "maxLoss": 25000,
+  "maxTrades": 1,
+  "perTradeRisk": 25000,
+  "instrument": "futures",
+  "notes": [
+   "Live trading is not switched on in this app, so trades are simulated with real prices."
+  ],
+  "quizWrong": []
+ },
+ "suggestions": {},
+ "position": {
+  "id": "492c44c5",
+  "market": "banknifty",
+  "name": "Nifty Bank",
+  "side": 1,
+  "qty": 30,
+  "instrument": "futures",
+  "entryIndex": 63697.8,
+  "stop": 63697.8,
+  "initialStop": 63081.35,
+  "target": 64930.7,
+  "risk": 616.4500000000044,
+  "trailed": true,
+  "entryTime": "2026-12-04T10:26:23.550064+05:30",
+  "mode": "paper",
+  "entryPrice": 63697.8,
+  "entryOrderId": "paper-f9c9282c",
+  "stopOrderId": "paper-stop",
+  "lastIndex": 64271.55,
+  "unrealized": 16666.42
+ },
+ "trades": [],
+ "realized": 0.0,
+ "locked": null,
+ "log": [
+  {
+   "t": "10:21:12",
+   "msg": "Session started: paper mode, max loss \u20b925,000, 1 trade(s), futures"
+  },
+  {
+   "t": "10:21:14",
+   "msg": "Nifty Bank: Signal fired but price has already run away from the entry: skipped."
+  },
+  {
+   "t": "10:21:34",
+   "msg": "Signal Nifty Bank BUY on the 10:00 candle: entry ~63,879.05, stop 63,081.35 (798 pts), target 65,474.45. Not suggested: Can't size this safely: one lot would risk about \u20b927,521 at the stop, above your \u20b925,000 per-trade limit."
+  },
+  {
+   "t": "10:26:23",
+   "msg": "Entered long Nifty Bank: 30 futures @ 63,697.80. Stop 63,081.35, target 64,930.70 (index levels)."
+  },
+  {
+   "t": "10:49:45",
+   "msg": "Up 1R: stop moved to break-even (63,697.80). This trade can no longer lose beyond charges and slippage."
+  }
+ ],
+ "answers": {
+  "trade": true,
+  "capital": 500000,
+  "maxLoss": 25000,
+  "maxTrades": 1,
+  "instrument": "futures",
+  "experience": "Over 2 years",
+  "quiz": {
+   "stop": 1,
+   "option": 1,
+   "limit": 2
+  }
+ },
+ "signalsSeen": [
+  "banknifty-skip-10:2",
+  "banknifty-10:00"
+ ]
+}

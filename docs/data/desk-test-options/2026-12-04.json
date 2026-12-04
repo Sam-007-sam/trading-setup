@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-04",
+ "profile": {
+  "allowed": true,
+  "mode": "paper",
+  "capital": 100000,
+  "maxLoss": 5000,
+  "maxTrades": 1,
+  "perTradeRisk": 5000,
+  "instrument": "options",
+  "notes": [
+   "Live trading is not switched on in this app, so trades are simulated with real prices."
+  ],
+  "quizWrong": []
+ },
+ "suggestions": {},
+ "position": {
+  "id": "f9baf029",
+  "market": "nifty50",
+  "name": "Nifty 50",
+  "side": 1,
+  "qty": 65,
+  "instrument": "option",
+  "entryIndex": 25775.05,
+  "stop": 25633.45,
+  "initialStop": 25633.45,
+  "target": 26058.25,
+  "risk": 141.59999999999854,
+  "trailed": false,
+  "entryTime": "2026-12-04T10:46:43.747911+05:30",
+  "mode": "paper",
+  "option": {
+   "kind": "CE",
+   "strike": 25800,
+   "daysToExpiry": 4.5,
+   "vix": 15.5600004196167,
+   "delta": 0.5
+  },
+  "entryPrice": 175.53494105445134,
+  "entryOrderId": "paper-623c150d",
+  "stopOrderId": "paper-stop",
+  "lastIndex": 25755.15,
+  "unrealized": -712.98
+ },
+ "trades": [],
+ "realized": 0.0,
+ "locked": null,
+ "log": [
+  {
+   "t": "10:21:12",
+   "msg": "Session started: paper mode, max loss \u20b95,000, 1 trade(s), options"
+  },
+  {
+   "t": "10:21:14",
+   "msg": "Nifty Bank: Signal fired but price has already run away from the entry: skipped."
+  },
+  {
+   "t": "10:21:34",
+   "msg": "Signal Nifty Bank BUY on the 10:00 candle: entry ~63,879.05, stop 63,081.35 (798 pts), target 65,474.45. Not suggested: Can't size this safely: one lot would risk about \u20b914,316 at the stop, above your \u20b95,000 per-trade limit."
+  },
+  {
+   "t": "10:45:01",
+   "msg": "Signal Nifty 50 BUY on the 10:30 candle: entry ~25,771.75, stop 25,633.45 (138 pts), target 26,048.35. Not suggested: Can't size this safely: one lot would risk about \u20b95,219 at the stop, above your \u20b95,000 per-trade limit."
+  },
+  {
+   "t": "10:46:43",
+   "msg": "Entered long Nifty 50: 65 25800 CE @ \u20b9175.53. Stop 25,633.45, target 26,058.25 (index levels)."
+  }
+ ],
+ "answers": {
+  "trade": true,
+  "capital": 100000,
+  "maxLoss": 5000,
+  "maxTrades": 1,
+  "instrument": "options",
+  "experience": "Over 2 years",
+  "quiz": {
+   "stop": 1,
+   "option": 1,
+   "limit": 2
+  }
+ },
+ "signalsSeen": [
+  "banknifty-skip-10:2",
+  "banknifty-10:00",
+  "nifty50-10:30"
+ ]
+}
