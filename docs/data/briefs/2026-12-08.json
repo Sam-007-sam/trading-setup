@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-08",
+ "windowLabel": "Tue 08 Dec 2026, refreshed 06:08 AM IST. Covers the previous close to now",
+ "bias": {
+  "score": -0.62,
+  "label": "Bearish tilt",
+  "summary": "Rule-based read: risk assets moved -1.24% on average overnight and Brent moved -2.42%. Add an Anthropic API key for a written analysis with news."
+ },
+ "keyStats": [
+  {
+   "label": "GIFT Nifty (pre-open)",
+   "value": "—",
+   "dir": "flat"
+  },
+  {
+   "label": "Nifty 50 close",
+   "value": "25,698.90",
+   "change": "+0.20%",
+   "dir": "up"
+  },
+  {
+   "label": "Bank Nifty close",
+   "value": "64,118.75",
+   "change": "+1.33%",
+   "dir": "up"
+  },
+  {
+   "label": "India VIX",
+   "value": "15.06",
+   "change": "-1.63%",
+   "dir": "up"
+  },
+  {
+   "label": "FII net (07-Dec-2026)",
+   "value": "₹684 cr",
+   "change": "DII ₹+3,345 cr",
+   "dir": "up"
+  },
+  {
+   "label": "USD/INR",
+   "value": "92.71",
+   "change": "-0.28%",
+   "dir": "up"
+  },
+  {
+   "label": "Brent crude",
+   "value": "89.41",
+   "change": "-2.42%",
+   "dir": "up"
+  },
+  {
+   "label": "US 10Y yield",
+   "value": "5.004",
+   "change": "-0.36%",
+   "dir": "up"
+  }
+ ],
+ "global": [
+  {
+   "group": "US (last close)",
+   "name": "Dow Jones",
+   "value": "50,420.61",
+   "chg": -0.67
+  },
+  {
+   "group": "US (last close)",
+   "name": "S&P 500",
+   "value": "7,222.54",
+   "chg": -1.02
+  },
+  {
+   "group": "US (last close)",
+   "name": "Nasdaq Composite",
+   "value": "23,826.04",
+   "chg": -1.49
+  },
+  {
+   "group": "US (last close)",
+   "name": "CBOE VIX",
+   "value": "23.26",
+   "chg": 7.34
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Nikkei 225",
+   "value": "58,919",
+   "chg": -1.71
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Hang Seng",
+   "value": "22,273",
+   "chg": -1.17
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Kospi",
+   "value": "5,200",
+   "chg": -0.8
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Shanghai",
+   "value": "3,619",
+   "chg": -1.24
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "ASX 200",
+   "value": "9,161",
+   "chg": -0.01
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "DAX",
+   "value": "25,917.05",
+   "chg": 0.4
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "FTSE 100",
+   "value": "10,976.30",
+   "chg": 0.46
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Brent crude ($/bbl)",
+   "value": "89.41",
+   "chg": -2.42
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "WTI crude ($/bbl)",
+   "value": "81.18",
+   "chg": -2.37
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Gold ($/oz)",
+   "value": "3,805",
+   "chg": 0.57
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US dollar index",
+   "value": "104.68",
+   "chg": -0.21
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "USD/INR",
+   "value": "92.71",
+   "chg": -0.28
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US 10Y yield (%)",
+   "value": "5.004",
+   "chg": -0.36
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Bitcoin ($)",
+   "value": "47,041",
+   "chg": 1.36
+  }
+ ],
+ "globalNote": "Asia levels are early-morning readings and keep moving until their close.",
+ "india": {
+  "recap": "Nifty 50 closed at 25,698.90 (+0.20%) on 2026-12-04, and Bank Nifty at 64,118.75 (+1.33%). 6 of 10 sector indices rose; IT led (+1.94%) and Auto lagged (-0.62%).",
+  "sectors": [
+   {
+    "name": "IT",
+    "chg": 1.94
+   },
+   {
+    "name": "PSU Bank",
+    "chg": 1.94
+   },
+   {
+    "name": "Bank",
+    "chg": 1.33
+   },
+   {
+    "name": "FMCG",
+    "chg": 0.84
+   },
+   {
+    "name": "Financial Svcs",
+    "chg": 0.42
+   },
+   {
+    "name": "Realty",
+    "chg": 0.1
+   },
+   {
+    "name": "Pharma",
+    "chg": -0.17
+   },
+   {
+    "name": "Metal",
+    "chg": -0.19
+   },
+   {
+    "name": "Energy",
+    "chg": -0.61
+   },
+   {
+    "name": "Auto",
+    "chg": -0.62
+   }
+  ],
+  "gainers": [],
+  "losers": []
+ },
+ "flows": {
+  "dii": 3344.6,
+  "fii": 683.64,
+  "date": "07-Dec-2026"
+ },
+ "levels": {
+  "support": [
+   25503,
+   25307
+  ],
+  "resistance": [
+   25849,
+   25998
+  ],
+  "note": "Classic pivot levels from the last session (pivot 25,653). See the Indicators tab for the full picture."
+ },
+ "options": {
+  "asOf": "06:08 AM IST, 08 Dec",
+  "nifty": {
+   "pcr": 1.29,
+   "maxPain": 25800,
+   "callWall": 26000,
+   "putWall": 25700,
+   "expiry": "08-Dec-2026"
+  },
+  "banknifty": {
+   "pcr": 0.93,
+   "maxPain": 64000,
+   "callWall": 66000,
+   "putWall": 65000,
+   "expiry": "29-Dec-2026"
+  }
+ },
+ "news": [
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
+   "body": "AssetGro Fintech Ltd has secured approval from the Securities and Exchange Board of India (Sebi) for its upcoming initial public offering, aiming to raise between Rs 2,000 and Rs 2,500 crore. This IPO will feature about "
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "US stocks today: US stocks slide as AI trade faces fresh scrutiny, Tesla plunges 11% after SpaceX deal collapse",
+   "body": "The Nasdaq and S&amp;P 500 faced setbacks as worries over artificial intelligence stunted growth in technology stocks. Tesla's share prices tanked after its merger talks with SpaceX fell apart due to valuation disagreeme"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Oyo's Rs 3,350 crore IPO set to hit D-Street this week. Check all key details",
+   "body": "Oyo parent Prism's Rs 3,350-crore IPO opens December 11, with a price band of Rs 12-13 per share. Here's a look at key dates, valuation, financials and issue details."
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Propstack inks pact with Knight Frank India to provide data on office, warehousing assets",
+   "body": "Propstack has teamed up with Knight Frank India to provide enhanced transaction data on office and warehousing assets. This strategic partnership aims to empower Knight Frank's research and advisory capabilities, facilit"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "India bonds track Treasuries higher, RBI cash infusion bets rise",
+   "body": "The Indian bond market sees a rise in value fueled by decreasing Treasury yields and heightened investor interest. Amid ongoing inflation worries, the Reserve Bank of India adjusted its key policy rate and hinted at futu"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+   "body": " Grasim Industries, Bharti Airtel, Nestle India, Maruti Suzuki and HCL Technologies were the biggest Nifty gainers, while losers included Sun Pharma, BPCL, Reliance Industries, MM and Hindalco Industries"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+   "body": " Analysts expect the market to maintain the bullish undertone as elections and corporate earnings season continue"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
+   "body": " Broader markets outperformed benchmarks, with the BSE Midcap and BSE Smallcap rising up to 0.9 percent"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+   "body": " India VIX, which measures near-term volatility saw a sharp fall of 18 percent to trade around 10.42"
+  }
+ ],
+ "watch": [],
+ "watchNotes": {},
+ "events": [],
+ "sources": [
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com"
+  },
+  {
+   "name": "NSE India",
+   "url": "https://www.nseindia.com"
+  }
+ ],
+ "compiledNote": "Generated automatically at 06:08 AM IST."
+}
