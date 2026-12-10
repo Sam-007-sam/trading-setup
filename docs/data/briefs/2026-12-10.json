@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-10",
+ "windowLabel": "Thu 10 Dec 2026, refreshed 06:23 AM IST. Covers the previous close to now",
+ "bias": {
+  "score": 0.25,
+  "label": "Mildly positive",
+  "summary": "Rule-based read: risk assets moved +0.50% on average overnight and Brent moved -2.87%. Add an Anthropic API key for a written analysis with news."
+ },
+ "keyStats": [
+  {
+   "label": "GIFT Nifty (pre-open)",
+   "value": "—",
+   "dir": "flat"
+  },
+  {
+   "label": "Nifty 50 close",
+   "value": "25,935.35",
+   "change": "+0.05%",
+   "dir": "up"
+  },
+  {
+   "label": "Bank Nifty close",
+   "value": "64,155.65",
+   "change": "-0.17%",
+   "dir": "down"
+  },
+  {
+   "label": "India VIX",
+   "value": "14.43",
+   "change": "-3.54%",
+   "dir": "up"
+  },
+  {
+   "label": "FII net (09-Dec-2026)",
+   "value": "₹3,412 cr",
+   "change": "DII ₹-654 cr",
+   "dir": "up"
+  },
+  {
+   "label": "USD/INR",
+   "value": "92.43",
+   "change": "-0.12%",
+   "dir": "up"
+  },
+  {
+   "label": "Brent crude",
+   "value": "88.15",
+   "change": "-2.87%",
+   "dir": "up"
+  },
+  {
+   "label": "US 10Y yield",
+   "value": "4.937",
+   "change": "-1.34%",
+   "dir": "up"
+  }
+ ],
+ "global": [
+  {
+   "group": "US (last close)",
+   "name": "Dow Jones",
+   "value": "50,735.17",
+   "chg": -0.01
+  },
+  {
+   "group": "US (last close)",
+   "name": "S&P 500",
+   "value": "7,258.07",
+   "chg": 0.01
+  },
+  {
+   "group": "US (last close)",
+   "name": "Nasdaq Composite",
+   "value": "24,063.38",
+   "chg": 0.16
+  },
+  {
+   "group": "US (last close)",
+   "name": "CBOE VIX",
+   "value": "20.73",
+   "chg": -5.04
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Nikkei 225",
+   "value": "60,292",
+   "chg": 0.47
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Hang Seng",
+   "value": "22,553",
+   "chg": 0.9
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Kospi",
+   "value": "5,381",
+   "chg": 0.98
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Shanghai",
+   "value": "3,640",
+   "chg": 1.08
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "ASX 200",
+   "value": "9,121",
+   "chg": -0.17
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "DAX",
+   "value": "25,758.99",
+   "chg": -0.16
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "FTSE 100",
+   "value": "10,951.70",
+   "chg": -0.23
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Brent crude ($/bbl)",
+   "value": "88.15",
+   "chg": -2.87
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "WTI crude ($/bbl)",
+   "value": "82.18",
+   "chg": -0.13
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Gold ($/oz)",
+   "value": "3,840",
+   "chg": 1.14
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US dollar index",
+   "value": "104.58",
+   "chg": -0.15
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "USD/INR",
+   "value": "92.43",
+   "chg": -0.12
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US 10Y yield (%)",
+   "value": "4.937",
+   "chg": -1.34
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Bitcoin ($)",
+   "value": "49,804",
+   "chg": 5.3
+  }
+ ],
+ "globalNote": "Asia levels are early-morning readings and keep moving until their close.",
+ "india": {
+  "recap": "Nifty 50 closed at 25,935.35 (+0.05%) on 2026-12-08, and Bank Nifty at 64,155.65 (-0.17%). 6 of 10 sector indices rose; Realty led (+2.03%) and PSU Bank lagged (-0.35%).",
+  "sectors": [
+   {
+    "name": "Realty",
+    "chg": 2.03
+   },
+   {
+    "name": "Auto",
+    "chg": 1.02
+   },
+   {
+    "name": "IT",
+    "chg": 0.62
+   },
+   {
+    "name": "Metal",
+    "chg": 0.18
+   },
+   {
+    "name": "FMCG",
+    "chg": 0.11
+   },
+   {
+    "name": "Energy",
+    "chg": 0.11
+   },
+   {
+    "name": "Financial Svcs",
+    "chg": -0.1
+   },
+   {
+    "name": "Pharma",
+    "chg": -0.11
+   },
+   {
+    "name": "Bank",
+    "chg": -0.17
+   },
+   {
+    "name": "PSU Bank",
+    "chg": -0.35
+   }
+  ],
+  "gainers": [],
+  "losers": []
+ },
+ "flows": {
+  "dii": -654.44,
+  "fii": 3412.23,
+  "date": "09-Dec-2026"
+ },
+ "levels": {
+  "support": [
+   25826,
+   25716
+  ],
+  "resistance": [
+   26094,
+   26252
+  ],
+  "note": "Classic pivot levels from the last session (pivot 25,984). See the Indicators tab for the full picture."
+ },
+ "options": {
+  "asOf": "06:23 AM IST, 10 Dec",
+  "nifty": {
+   "pcr": 0.9,
+   "maxPain": 26000,
+   "callWall": 27500,
+   "putWall": 26000,
+   "expiry": "15-Dec-2026"
+  },
+  "banknifty": {
+   "pcr": 0.92,
+   "maxPain": 64000,
+   "callWall": 66000,
+   "putWall": 65000,
+   "expiry": "29-Dec-2026"
+  }
+ },
+ "news": [
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
+   "body": "Nvidia's stock prices rose after the release of its quarterly earnings report, coinciding with a drastic cut in CEO Jensen Huang's salary to just $1 annually. Amid scrutiny over personal and governance issues, the compan"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for healthy returns",
+   "body": "​Indian markets remained volatile ahead of the expected Fed rate hike, with domestic institutional buying cushioning foreign outflows. Technical analysts recommend four stocks for Thursday: Aether Industries, Raymond, Et"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
+   "body": "In addition, Elevation Capital, through its arm Elevation Capital FII Holdings Ltd, sold a little over 8.01 lakh shares, representing a 0.12 per cent stake in the fintech company, as per the data."
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "NSE Social Stock Exchange raises Rs 50 crore for 19 projects",
+   "body": "The National Stock Exchange (NSE) has raised Rs 50 crore through its Social Stock Exchange (NSE-SSE) to support 19 projects, marking a milestone in fundraising for social impact initiatives."
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Sebi extends deadline to Jun 2027 for merchant bankers to implement SBU framework",
+   "body": "The extension follows representations from merchant bankers highlighting challenges in implementing the SBU-related guidelines."
+  }
+ ],
+ "watch": [],
+ "watchNotes": {},
+ "events": [],
+ "sources": [
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com"
+  },
+  {
+   "name": "NSE India",
+   "url": "https://www.nseindia.com"
+  }
+ ],
+ "compiledNote": "Generated automatically at 06:23 AM IST."
+}
