@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-11",
+ "windowLabel": "Fri 11 Dec 2026, refreshed 08:54 AM IST. Covers the previous close to now",
+ "bias": {
+  "score": -1.0,
+  "label": "Bearish tilt",
+  "summary": "Rule-based read: risk assets moved -3.06% on average overnight and Brent moved -1.46%. Add an Anthropic API key for a written analysis with news."
+ },
+ "keyStats": [
+  {
+   "label": "GIFT Nifty (pre-open)",
+   "value": "—",
+   "dir": "flat"
+  },
+  {
+   "label": "Nifty 50 close",
+   "value": "25,719.45",
+   "change": "-0.94%",
+   "dir": "down"
+  },
+  {
+   "label": "Bank Nifty close",
+   "value": "63,869.55",
+   "change": "-0.66%",
+   "dir": "down"
+  },
+  {
+   "label": "India VIX",
+   "value": "14.52",
+   "change": "+0.48%",
+   "dir": "down"
+  },
+  {
+   "label": "FII net (10-Dec-2026)",
+   "value": "₹4,986 cr",
+   "change": "DII ₹+3,944 cr",
+   "dir": "up"
+  },
+  {
+   "label": "USD/INR",
+   "value": "92.66",
+   "change": "+0.17%",
+   "dir": "down"
+  },
+  {
+   "label": "Brent crude",
+   "value": "88.39",
+   "change": "-1.46%",
+   "dir": "up"
+  },
+  {
+   "label": "US 10Y yield",
+   "value": "4.929",
+   "change": "-0.16%",
+   "dir": "up"
+  }
+ ],
+ "global": [
+  {
+   "group": "US (last close)",
+   "name": "Dow Jones",
+   "value": "49,148.59",
+   "chg": -3.13
+  },
+  {
+   "group": "US (last close)",
+   "name": "S&P 500",
+   "value": "7,046.57",
+   "chg": -2.91
+  },
+  {
+   "group": "US (last close)",
+   "name": "Nasdaq Composite",
+   "value": "23,334.34",
+   "chg": -3.03
+  },
+  {
+   "group": "US (last close)",
+   "name": "CBOE VIX",
+   "value": "26.23",
+   "chg": 26.53
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Nikkei 225",
+   "value": "57,888",
+   "chg": -3.22
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Hang Seng",
+   "value": "22,074",
+   "chg": -1.56
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Kospi",
+   "value": "5,105",
+   "chg": -4.6
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Shanghai",
+   "value": "3,611",
+   "chg": -1.15
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "ASX 200",
+   "value": "8,882",
+   "chg": -2.36
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "DAX",
+   "value": "25,605.05",
+   "chg": -1.43
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "FTSE 100",
+   "value": "10,877.30",
+   "chg": -0.92
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Brent crude ($/bbl)",
+   "value": "88.39",
+   "chg": -1.46
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "WTI crude ($/bbl)",
+   "value": "80.10",
+   "chg": -2.33
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Gold ($/oz)",
+   "value": "3,666",
+   "chg": -3.57
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US dollar index",
+   "value": "105.63",
+   "chg": 0.93
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "USD/INR",
+   "value": "92.66",
+   "chg": 0.17
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US 10Y yield (%)",
+   "value": "4.929",
+   "chg": -0.16
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Bitcoin ($)",
+   "value": "46,564",
+   "chg": -7.65
+  }
+ ],
+ "globalNote": "Asia levels are early-morning readings and keep moving until their close.",
+ "india": {
+  "recap": "Nifty 50 closed at 25,719.45 (-0.94%) on 2026-12-10, and Bank Nifty at 63,869.55 (-0.66%). 0 of 10 sector indices rose; Auto led (-0.08%) and IT lagged (-1.85%).",
+  "sectors": [
+   {
+    "name": "Auto",
+    "chg": -0.08
+   },
+   {
+    "name": "PSU Bank",
+    "chg": -0.09
+   },
+   {
+    "name": "Pharma",
+    "chg": -0.44
+   },
+   {
+    "name": "FMCG",
+    "chg": -0.46
+   },
+   {
+    "name": "Energy",
+    "chg": -0.57
+   },
+   {
+    "name": "Realty",
+    "chg": -0.64
+   },
+   {
+    "name": "Bank",
+    "chg": -0.66
+   },
+   {
+    "name": "Financial Svcs",
+    "chg": -0.88
+   },
+   {
+    "name": "Metal",
+    "chg": -1.62
+   },
+   {
+    "name": "IT",
+    "chg": -1.85
+   }
+  ],
+  "gainers": [],
+  "losers": []
+ },
+ "flows": {
+  "dii": 3944.39,
+  "fii": 4985.56,
+  "date": "10-Dec-2026"
+ },
+ "levels": {
+  "support": [
+   25613,
+   25507
+  ],
+  "resistance": [
+   25917,
+   26115
+  ],
+  "note": "Classic pivot levels from the last session (pivot 25,811). See the Indicators tab for the full picture."
+ },
+ "options": {
+  "asOf": "08:54 AM IST, 11 Dec",
+  "nifty": {
+   "pcr": 0.61,
+   "maxPain": 25850,
+   "callWall": 26000,
+   "putWall": 25000,
+   "expiry": "15-Dec-2026"
+  },
+  "banknifty": {
+   "pcr": 0.9,
+   "maxPain": 64000,
+   "callWall": 66000,
+   "putWall": 65000,
+   "expiry": "29-Dec-2026"
+  }
+ },
+ "news": [
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Gold heads for weekly drop as Fed signals more rate hikes",
+   "body": "Gold prices have witnessed a downturn for the second day in a row, pointing towards a possible weekly loss. Spot gold prices dropped by 0.8% to $3,650.79 per ounce, the lowest recorded since early December. Following the"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a gap-down start; Asian shares trade lower",
+   "body": ""
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "King dollar reigns as AI trade turns sour",
+   "body": "The US dollar has soared to a 21-month high, driven by a global equities selloff and heightened inflation concerns. This year alone, the dollar has appreciated over 7%, outpacing currencies like the euro and pound. Inves"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Global Market Today: Asian stocks slide as AI jitters sink tech firms",
+   "body": "Asian stock markets plummeted as US equity-index futures took a hit due to escalating worries over funding for the artificial-intelligence expansion. The dollar soared to its highest since April 2025, driven by a surge i"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
+   "body": "AU Small Finance has successfully launched a Rs 6,000-crore qualified institutional placement to strengthen its capital base. The bank aimed to raise Rs 4,000 crore, but demand prompted an additional Rs 2,000 crore. Stro"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+   "body": " Grasim Industries, Bharti Airtel, Nestle India, Maruti Suzuki and HCL Technologies were the biggest Nifty gainers, while losers included Sun Pharma, BPCL, Reliance Industries, MM and Hindalco Industries"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+   "body": " Analysts expect the market to maintain the bullish undertone as elections and corporate earnings season continue"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
+   "body": " Broader markets outperformed benchmarks, with the BSE Midcap and BSE Smallcap rising up to 0.9 percent"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+   "body": " India VIX, which measures near-term volatility saw a sharp fall of 18 percent to trade around 10.42"
+  }
+ ],
+ "watch": [],
+ "watchNotes": {},
+ "events": [],
+ "sources": [
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com"
+  },
+  {
+   "name": "NSE India",
+   "url": "https://www.nseindia.com"
+  }
+ ],
+ "compiledNote": "Generated automatically at 08:54 AM IST."
+}
