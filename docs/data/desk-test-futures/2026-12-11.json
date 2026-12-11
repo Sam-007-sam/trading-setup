@@ -14,7 +14,27 @@
   "quizWrong": []
  },
  "suggestions": {},
- "position": null,
+ "position": {
+  "id": "e279e317",
+  "market": "nifty50",
+  "name": "Nifty 50",
+  "side": 1,
+  "qty": 65,
+  "instrument": "futures",
+  "entryIndex": 25704.2,
+  "stop": 25615.38,
+  "initialStop": 25615.38,
+  "target": 25881.85,
+  "risk": 88.81999999999971,
+  "trailed": false,
+  "entryTime": "2026-12-11T09:45:01.812942+05:30",
+  "mode": "paper",
+  "entryPrice": 25704.2,
+  "entryOrderId": "paper-bdb4806c",
+  "stopOrderId": "paper-stop",
+  "lastIndex": 25715.35,
+  "unrealized": 243.25
+ },
  "trades": [],
  "realized": 0.0,
  "locked": null,
@@ -22,6 +42,14 @@
   {
    "t": "00:29:28",
    "msg": "Session started: paper mode, max loss \u20b925,000, 1 trade(s), futures"
+  },
+  {
+   "t": "09:45:01",
+   "msg": "Signal Nifty 50 BUY on the 09:30 candle: entry ~25,704.20, stop 25,615.38 (89 pts), target 25,881.85. Suggested: 65 qty, \u20b95,774 at risk."
+  },
+  {
+   "t": "09:45:01",
+   "msg": "Entered long Nifty 50: 65 futures @ 25,704.20. Stop 25,615.38, target 25,881.85 (index levels)."
   }
  ],
  "answers": {
@@ -37,5 +65,7 @@
    "limit": 2
   }
  },
- "signalsSeen": []
+ "signalsSeen": [
+  "nifty50-09:30"
+ ]
 }

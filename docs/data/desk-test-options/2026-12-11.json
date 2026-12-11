@@ -14,7 +14,34 @@
   "quizWrong": []
  },
  "suggestions": {},
- "position": null,
+ "position": {
+  "id": "c8e2a368",
+  "market": "nifty50",
+  "name": "Nifty 50",
+  "side": 1,
+  "qty": 65,
+  "instrument": "option",
+  "entryIndex": 25704.2,
+  "stop": 25615.38,
+  "initialStop": 25615.38,
+  "target": 25881.85,
+  "risk": 88.81999999999971,
+  "trailed": false,
+  "entryTime": "2026-12-11T09:45:02.034861+05:30",
+  "mode": "paper",
+  "option": {
+   "kind": "CE",
+   "strike": 25700,
+   "daysToExpiry": 4.5,
+   "vix": 14.952500343322754,
+   "delta": 0.53
+  },
+  "entryPrice": 182.846927708757,
+  "entryOrderId": "paper-14993d09",
+  "stopOrderId": "paper-stop",
+  "lastIndex": 25715.35,
+  "unrealized": 299.69
+ },
  "trades": [],
  "realized": 0.0,
  "locked": null,
@@ -22,6 +49,14 @@
   {
    "t": "00:29:28",
    "msg": "Session started: paper mode, max loss \u20b95,000, 1 trade(s), options"
+  },
+  {
+   "t": "09:45:02",
+   "msg": "Signal Nifty 50 BUY on the 09:30 candle: entry ~25,704.20, stop 25,615.38 (89 pts), target 25,881.85. Suggested: 65 qty, \u20b93,040 at risk."
+  },
+  {
+   "t": "09:45:02",
+   "msg": "Entered long Nifty 50: 65 25700 CE @ \u20b9182.85. Stop 25,615.38, target 25,881.85 (index levels)."
   }
  ],
  "answers": {
@@ -37,5 +72,7 @@
    "limit": 2
   }
  },
- "signalsSeen": []
+ "signalsSeen": [
+  "nifty50-09:30"
+ ]
 }
