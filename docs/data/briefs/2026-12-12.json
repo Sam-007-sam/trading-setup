@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-12",
+ "windowLabel": "Sat 12 Dec 2026, refreshed 08:51 AM IST. Covers the previous close to now",
+ "bias": {
+  "score": -0.86,
+  "label": "Bearish tilt",
+  "summary": "Rule-based read: risk assets moved -1.73% on average overnight and Brent moved -8.25%. Add an Anthropic API key for a written analysis with news."
+ },
+ "keyStats": [
+  {
+   "label": "GIFT Nifty (pre-open)",
+   "value": "—",
+   "dir": "flat"
+  },
+  {
+   "label": "Nifty 50 close",
+   "value": "25,921.80",
+   "change": "+0.79%",
+   "dir": "up"
+  },
+  {
+   "label": "Bank Nifty close",
+   "value": "64,552.90",
+   "change": "+1.07%",
+   "dir": "up"
+  },
+  {
+   "label": "India VIX",
+   "value": "14.85",
+   "change": "+2.27%",
+   "dir": "down"
+  },
+  {
+   "label": "FII net (11-Dec-2026)",
+   "value": "₹-444 cr",
+   "change": "DII ₹+1,272 cr",
+   "dir": "down"
+  },
+  {
+   "label": "USD/INR",
+   "value": "92.75",
+   "change": "+0.27%",
+   "dir": "down"
+  },
+  {
+   "label": "Brent crude",
+   "value": "82.74",
+   "change": "-8.25%",
+   "dir": "up"
+  },
+  {
+   "label": "US 10Y yield",
+   "value": "4.883",
+   "change": "-0.93%",
+   "dir": "up"
+  }
+ ],
+ "global": [
+  {
+   "group": "US (last close)",
+   "name": "Dow Jones",
+   "value": "48,993.88",
+   "chg": -0.31
+  },
+  {
+   "group": "US (last close)",
+   "name": "S&P 500",
+   "value": "7,066.17",
+   "chg": 0.28
+  },
+  {
+   "group": "US (last close)",
+   "name": "Nasdaq Composite",
+   "value": "23,587.96",
+   "chg": 1.09
+  },
+  {
+   "group": "US (last close)",
+   "name": "CBOE VIX",
+   "value": "23.25",
+   "chg": -11.36
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Nikkei 225",
+   "value": "57,565",
+   "chg": -3.76
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Hang Seng",
+   "value": "22,227",
+   "chg": -0.88
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Kospi",
+   "value": "5,064",
+   "chg": -5.36
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Shanghai",
+   "value": "3,629",
+   "chg": -0.65
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "ASX 200",
+   "value": "8,875",
+   "chg": -2.44
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "DAX",
+   "value": "25,315.60",
+   "chg": -1.13
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "FTSE 100",
+   "value": "10,790.90",
+   "chg": -0.79
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Brent crude ($/bbl)",
+   "value": "82.74",
+   "chg": -8.25
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "WTI crude ($/bbl)",
+   "value": "76.95",
+   "chg": -6.06
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Gold ($/oz)",
+   "value": "3,753",
+   "chg": 0.2
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US dollar index",
+   "value": "105.49",
+   "chg": -0.17
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "USD/INR",
+   "value": "92.75",
+   "chg": 0.27
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US 10Y yield (%)",
+   "value": "4.883",
+   "chg": -0.93
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Bitcoin ($)",
+   "value": "47,401",
+   "chg": 1.12
+  }
+ ],
+ "globalNote": "Asia levels are early-morning readings and keep moving until their close.",
+ "india": {
+  "recap": "Nifty 50 closed at 25,921.80 (+0.79%) on 2026-12-11, and Bank Nifty at 64,552.90 (+1.07%). 6 of 10 sector indices rose; Auto led (+1.64%) and IT lagged (-0.88%).",
+  "sectors": [
+   {
+    "name": "Auto",
+    "chg": 1.64
+   },
+   {
+    "name": "Financial Svcs",
+    "chg": 1.39
+   },
+   {
+    "name": "Realty",
+    "chg": 1.13
+   },
+   {
+    "name": "Bank",
+    "chg": 1.07
+   },
+   {
+    "name": "PSU Bank",
+    "chg": 0.6
+   },
+   {
+    "name": "FMCG",
+    "chg": 0.24
+   },
+   {
+    "name": "Energy",
+    "chg": -0.09
+   },
+   {
+    "name": "Pharma",
+    "chg": -0.11
+   },
+   {
+    "name": "Metal",
+    "chg": -0.87
+   },
+   {
+    "name": "IT",
+    "chg": -0.88
+   }
+  ],
+  "gainers": [],
+  "losers": []
+ },
+ "flows": {
+  "dii": 1272.32,
+  "fii": -444.45,
+  "date": "11-Dec-2026"
+ },
+ "levels": {
+  "support": [
+   25663,
+   25405
+  ],
+  "resistance": [
+   26067,
+   26213
+  ],
+  "note": "Classic pivot levels from the last session (pivot 25,809). See the Indicators tab for the full picture."
+ },
+ "options": {
+  "asOf": "08:51 AM IST, 12 Dec",
+  "nifty": {
+   "pcr": 1.23,
+   "maxPain": 25900,
+   "callWall": 27000,
+   "putWall": 25000,
+   "expiry": "15-Dec-2026"
+  },
+  "banknifty": {
+   "pcr": 0.94,
+   "maxPain": 64000,
+   "callWall": 66000,
+   "putWall": 60000,
+   "expiry": "29-Dec-2026"
+  }
+ },
+ "news": [
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Four takeaways from all-night stock market’s first week",
+   "body": "Major U.S. exchanges have launched overnight stock trading, giving Asian investors and retail traders more flexibility. In its first week, activity centered on technology shares, AI funds, leveraged products and low-pric"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
+   "body": "GQG Partners sold a 0.84% stake in JSW Energy for Rs 713 crore, halving its holding to 0.84%. The sale follows a Rs 10,153-crore stake reduction in Adani Power, signalling further portfolio trimming in Indian equities."
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Agrum Foods plans to raise Rs 180-200 cr via IPO",
+   "body": "Agrum Foods India Ltd, a Punjab-based agri-infrastructure and food processing company, plans to raise about Rs 180-200 crore through an IPO to fund its next phase of growth. It intends to file its DRHP in the coming mont"
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil: Stock Market Highlights",
+   "body": ""
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Nvidia chip smuggling probe puts Megaspeed in spotlight. 5 things to know about the Singapore firm",
+   "body": "Singapore-based cloud computing firm Megaspeed is under investigation over the alleged diversion of restricted Nvidia AI chips to China. The US has indicted Chinese businessman Shuwei Shao, accusing him of helping procur"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+   "body": " Grasim Industries, Bharti Airtel, Nestle India, Maruti Suzuki and HCL Technologies were the biggest Nifty gainers, while losers included Sun Pharma, BPCL, Reliance Industries, MM and Hindalco Industries"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+   "body": " Analysts expect the market to maintain the bullish undertone as elections and corporate earnings season continue"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
+   "body": " Broader markets outperformed benchmarks, with the BSE Midcap and BSE Smallcap rising up to 0.9 percent"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+   "body": " India VIX, which measures near-term volatility saw a sharp fall of 18 percent to trade around 10.42"
+  }
+ ],
+ "watch": [],
+ "watchNotes": {},
+ "events": [],
+ "sources": [
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com"
+  },
+  {
+   "name": "NSE India",
+   "url": "https://www.nseindia.com"
+  }
+ ],
+ "compiledNote": "Generated automatically at 08:51 AM IST."
+}

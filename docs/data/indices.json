@@ -5,15 +5,10 @@
   "name": "Nifty 50",
   "short": "Nifty 50",
   "kind": "index",
-  "last": 25719.4492,
-  "lastDate": "2026-12-10",
-  "dayPct": -0.94,
+  "last": 25921.8008,
+  "lastDate": "2026-12-11",
+  "dayPct": 0.79,
   "series": [
-   {
-    "d": "2026-11-11",
-    "c": 25255.0508,
-    "p": 0.84
-   },
    {
     "d": "2026-11-12",
     "c": 25299.3496,
@@ -113,29 +108,34 @@
     "d": "2026-12-10",
     "c": 25719.4492,
     "p": -0.94
+   },
+   {
+    "d": "2026-12-11",
+    "c": 25921.8008,
+    "p": 0.79
    }
   ],
-  "monthPct": 2.69,
+  "monthPct": 2.64,
   "tech": {
-   "asOf": "2026-12-10",
-   "close": 25719.45,
+   "asOf": "2026-12-11",
+   "close": 25921.8,
    "rows": [
     {
      "name": "20-day EMA",
-     "value": 25471.02,
-     "reading": "Price 1.0% above",
+     "value": 25513.95,
+     "reading": "Price 1.6% above",
      "signal": "bull"
     },
     {
      "name": "50-day EMA",
-     "value": 24699.9,
-     "reading": "Price 4.1% above",
+     "value": 24747.82,
+     "reading": "Price 4.7% above",
      "signal": "bull"
     },
     {
      "name": "200-day EMA",
-     "value": 24244.48,
-     "reading": "Price 6.1% above",
+     "value": 24260.93,
+     "reading": "Price 6.8% above",
      "signal": "bull"
     },
     {
@@ -146,14 +146,14 @@
     },
     {
      "name": "RSI (14)",
-     "value": 59.5,
-     "reading": "Bullish momentum (falling)",
+     "value": 62.5,
+     "reading": "Bullish momentum (rising)",
      "signal": "bull"
     },
     {
      "name": "MACD (12, 26, 9)",
-     "value": -76.76,
-     "reading": "MACD below signal line, histogram growing.",
+     "value": -76.08,
+     "reading": "MACD below signal line, histogram shrinking.",
      "signal": "bear"
     },
     {
@@ -164,20 +164,20 @@
     },
     {
      "name": "Bollinger band (20, 2)",
-     "value": "25,091 to 26,202",
-     "reading": "Price at 57% of the band; band width 4.3%",
+     "value": "25,134 to 26,221",
+     "reading": "Price at 72% of the band; band width 4.2%",
      "signal": "neutral"
     },
     {
      "name": "ATR (14)",
-     "value": 333.27,
-     "reading": "Average daily range about 1.30% (333 points)",
+     "value": 338.32,
+     "reading": "Average daily range about 1.31% (338 points)",
      "signal": "neutral"
     },
     {
      "name": "52-week range",
      "value": "22,180 to 26,373",
-     "reading": "2.5% below the high, 16.0% above the low",
+     "reading": "1.7% below the high, 16.9% above the low",
      "signal": "neutral"
     }
    ],
@@ -186,18 +186,18 @@
    "bull": 6,
    "bear": 1,
    "pivots": {
-    "P": 25810.7,
-    "R1": 25917.0,
-    "S1": 25613.15,
-    "R2": 26114.55,
-    "S2": 25506.85,
-    "R3": 26220.85,
-    "S3": 25309.3,
-    "cprTop": 25856.33,
-    "cprBottom": 25765.07,
-    "cprWidthPct": 0.35
+    "P": 25808.53,
+    "R1": 26067.17,
+    "S1": 25663.17,
+    "R2": 26212.53,
+    "S2": 25404.53,
+    "R3": 26471.17,
+    "S3": 25259.17,
+    "cprTop": 25865.17,
+    "cprBottom": 25751.9,
+    "cprWidthPct": 0.44
    },
-   "atr": 333.27,
+   "atr": 338.32,
    "hi52": 26373.2,
    "lo52": 22179.9
   },
@@ -209,15 +209,10 @@
   "name": "Nifty Bank",
   "short": "Bank Nifty",
   "kind": "index",
-  "last": 63869.5508,
-  "lastDate": "2026-12-10",
-  "dayPct": -0.66,
+  "last": 64552.8984,
+  "lastDate": "2026-12-11",
+  "dayPct": 1.07,
   "series": [
-   {
-    "d": "2026-11-11",
-    "c": 60792.3984,
-    "p": 1.76
-   },
    {
     "d": "2026-11-12",
     "c": 61518.5,
@@ -317,29 +312,34 @@
     "d": "2026-12-10",
     "c": 63869.5508,
     "p": -0.66
+   },
+   {
+    "d": "2026-12-11",
+    "c": 64552.8984,
+    "p": 1.07
    }
   ],
-  "monthPct": 6.91,
+  "monthPct": 6.19,
   "tech": {
-   "asOf": "2026-12-10",
-   "close": 63869.55,
+   "asOf": "2026-12-11",
+   "close": 64552.9,
    "rows": [
     {
      "name": "20-day EMA",
-     "value": 62725.63,
-     "reading": "Price 1.8% above",
+     "value": 62899.66,
+     "reading": "Price 2.6% above",
      "signal": "bull"
     },
     {
      "name": "50-day EMA",
-     "value": 60197.24,
-     "reading": "Price 6.1% above",
+     "value": 60368.05,
+     "reading": "Price 6.9% above",
      "signal": "bull"
     },
     {
      "name": "200-day EMA",
-     "value": 57638.34,
-     "reading": "Price 10.8% above",
+     "value": 57706.67,
+     "reading": "Price 11.9% above",
      "signal": "bull"
     },
     {
@@ -350,14 +350,14 @@
     },
     {
      "name": "RSI (14)",
-     "value": 62.1,
-     "reading": "Bullish momentum (falling)",
+     "value": 65.1,
+     "reading": "Bullish momentum (rising)",
      "signal": "bull"
     },
     {
      "name": "MACD (12, 26, 9)",
-     "value": -199.0,
-     "reading": "MACD below signal line, histogram growing.",
+     "value": -192.81,
+     "reading": "MACD below signal line, histogram shrinking.",
      "signal": "bear"
     },
     {
@@ -368,20 +368,20 @@
     },
     {
      "name": "Bollinger band (20, 2)",
-     "value": "61,123 to 65,450",
-     "reading": "Price at 63% of the band; band width 6.8%",
+     "value": "61,368 to 65,508",
+     "reading": "Price at 77% of the band; band width 6.5%",
      "signal": "neutral"
     },
     {
      "name": "ATR (14)",
-     "value": 1010.45,
-     "reading": "Average daily range about 1.58% (1,010 points)",
+     "value": 1023.99,
+     "reading": "Average daily range about 1.59% (1,024 points)",
      "signal": "neutral"
     },
     {
      "name": "52-week range",
      "value": "49,955 to 65,193",
-     "reading": "2.0% below the high, 27.9% above the low",
+     "reading": "1.0% below the high, 29.2% above the low",
      "signal": "neutral"
     }
    ],
@@ -390,18 +390,18 @@
    "bull": 6,
    "bear": 1,
    "pivots": {
-    "P": 64065.13,
-    "R1": 64296.82,
-    "S1": 63637.87,
-    "R2": 64724.08,
-    "S2": 63406.18,
-    "R3": 64955.77,
-    "S3": 62978.92,
-    "cprTop": 64162.92,
-    "cprBottom": 63967.34,
-    "cprWidthPct": 0.31
+    "P": 64210.9,
+    "R1": 64981.85,
+    "S1": 63781.95,
+    "R2": 65410.8,
+    "S2": 63011.0,
+    "R3": 66181.75,
+    "S3": 62582.05,
+    "cprTop": 64381.9,
+    "cprBottom": 64039.9,
+    "cprWidthPct": 0.53
    },
-   "atr": 1010.45,
+   "atr": 1023.99,
    "hi52": 65193.4,
    "lo52": 49954.85
   },
@@ -413,15 +413,10 @@
   "name": "Nifty Financial Services",
   "short": "FinNifty",
   "kind": "index",
-  "last": 28524.75,
-  "lastDate": "2026-12-10",
-  "dayPct": -0.88,
+  "last": 28920.0508,
+  "lastDate": "2026-12-11",
+  "dayPct": 1.39,
   "series": [
-   {
-    "d": "2026-11-11",
-    "c": 27663.4004,
-    "p": 1.02
-   },
    {
     "d": "2026-11-12",
     "c": 28057.1504,
@@ -521,29 +516,34 @@
     "d": "2026-12-10",
     "c": 28524.75,
     "p": -0.88
+   },
+   {
+    "d": "2026-12-11",
+    "c": 28920.0508,
+    "p": 1.39
    }
   ],
-  "monthPct": 4.16,
+  "monthPct": 4.54,
   "tech": {
-   "asOf": "2026-12-10",
-   "close": 28524.75,
+   "asOf": "2026-12-11",
+   "close": 28920.05,
    "rows": [
     {
      "name": "20-day EMA",
-     "value": 28221.67,
-     "reading": "Price 1.1% above",
+     "value": 28288.19,
+     "reading": "Price 2.2% above",
      "signal": "bull"
     },
     {
      "name": "50-day EMA",
-     "value": 27188.73,
-     "reading": "Price 4.9% above",
+     "value": 27256.62,
+     "reading": "Price 6.1% above",
      "signal": "bull"
     },
     {
      "name": "200-day EMA",
-     "value": 26385.92,
-     "reading": "Price 8.1% above",
+     "value": 26410.96,
+     "reading": "Price 9.5% above",
      "signal": "bull"
     },
     {
@@ -554,14 +554,14 @@
     },
     {
      "name": "RSI (14)",
-     "value": 59.8,
-     "reading": "Bullish momentum (falling)",
+     "value": 64.3,
+     "reading": "Bullish momentum (rising)",
      "signal": "bull"
     },
     {
      "name": "MACD (12, 26, 9)",
-     "value": -111.55,
-     "reading": "MACD below signal line, histogram growing.",
+     "value": -103.31,
+     "reading": "MACD below signal line, histogram shrinking.",
      "signal": "bear"
     },
     {
@@ -572,20 +572,20 @@
     },
     {
      "name": "Bollinger band (20, 2)",
-     "value": "27,811 to 29,188",
-     "reading": "Price at 52% of the band; band width 4.8%",
+     "value": "27,862 to 29,223",
+     "reading": "Price at 78% of the band; band width 4.8%",
      "signal": "neutral"
     },
     {
      "name": "ATR (14)",
-     "value": 446.83,
-     "reading": "Average daily range about 1.57% (447 points)",
+     "value": 460.88,
+     "reading": "Average daily range about 1.59% (461 points)",
      "signal": "neutral"
     },
     {
      "name": "52-week range",
      "value": "23,374 to 29,169",
-     "reading": "2.2% below the high, 22.0% above the low",
+     "reading": "0.9% below the high, 23.7% above the low",
      "signal": "neutral"
     }
    ],
@@ -594,18 +594,18 @@
    "bull": 6,
    "bear": 1,
    "pivots": {
-    "P": 28638.67,
-    "R1": 28763.98,
-    "S1": 28399.43,
-    "R2": 29003.22,
-    "S2": 28274.12,
-    "R3": 29128.53,
-    "S3": 28034.88,
-    "cprTop": 28695.62,
-    "cprBottom": 28581.71,
-    "cprWidthPct": 0.4
+    "P": 28733.52,
+    "R1": 29148.53,
+    "S1": 28505.03,
+    "R2": 29377.02,
+    "S2": 28090.02,
+    "R3": 29792.03,
+    "S3": 27861.53,
+    "cprTop": 28826.78,
+    "cprBottom": 28640.25,
+    "cprWidthPct": 0.65
    },
-   "atr": 446.83,
+   "atr": 460.88,
    "hi52": 29168.8,
    "lo52": 23373.95
   },
@@ -617,15 +617,10 @@
   "name": "Nifty Midcap 50",
   "short": "Midcap 50",
   "kind": "index",
-  "last": 17991.3496,
-  "lastDate": "2026-12-10",
-  "dayPct": -0.79,
+  "last": 18043.3496,
+  "lastDate": "2026-12-11",
+  "dayPct": 0.29,
   "series": [
-   {
-    "d": "2026-11-11",
-    "c": 17753.5996,
-    "p": 0.93
-   },
    {
     "d": "2026-11-12",
     "c": 17884.9492,
@@ -725,29 +720,34 @@
     "d": "2026-12-10",
     "c": 17991.3496,
     "p": -0.79
+   },
+   {
+    "d": "2026-12-11",
+    "c": 18043.3496,
+    "p": 0.29
    }
   ],
-  "monthPct": 2.28,
+  "monthPct": 1.63,
   "tech": {
-   "asOf": "2026-12-10",
-   "close": 17991.35,
+   "asOf": "2026-12-11",
+   "close": 18043.35,
    "rows": [
     {
      "name": "20-day EMA",
-     "value": 17855.19,
-     "reading": "Price 0.8% above",
+     "value": 17873.11,
+     "reading": "Price 1.0% above",
      "signal": "bull"
     },
     {
      "name": "50-day EMA",
-     "value": 17620.8,
-     "reading": "Price 2.1% above",
+     "value": 17637.37,
+     "reading": "Price 2.3% above",
      "signal": "bull"
     },
     {
      "name": "200-day EMA",
-     "value": 17350.09,
-     "reading": "Price 3.7% above",
+     "value": 17356.62,
+     "reading": "Price 4.0% above",
      "signal": "bull"
     },
     {
@@ -758,14 +758,14 @@
     },
     {
      "name": "RSI (14)",
-     "value": 57.0,
-     "reading": "Bullish momentum (falling)",
+     "value": 58.3,
+     "reading": "Bullish momentum (rising)",
      "signal": "bull"
     },
     {
      "name": "MACD (12, 26, 9)",
-     "value": -11.57,
-     "reading": "MACD below signal line, histogram growing. Fresh crossover today.",
+     "value": -17.45,
+     "reading": "MACD below signal line, histogram growing.",
      "signal": "bear"
     },
     {
@@ -776,20 +776,20 @@
     },
     {
      "name": "Bollinger band (20, 2)",
-     "value": "17,590 to 18,251",
-     "reading": "Price at 61% of the band; band width 3.7%",
+     "value": "17,594 to 18,263",
+     "reading": "Price at 67% of the band; band width 3.7%",
      "signal": "neutral"
     },
     {
      "name": "ATR (14)",
-     "value": 222.5,
+     "value": 223.47,
      "reading": "Average daily range about 1.24% (223 points)",
      "signal": "neutral"
     },
     {
      "name": "52-week range",
      "value": "14,805 to 18,501",
-     "reading": "2.8% below the high, 21.5% above the low",
+     "reading": "2.5% below the high, 21.9% above the low",
      "signal": "neutral"
     }
    ],
@@ -798,18 +798,18 @@
    "bull": 6,
    "bear": 1,
    "pivots": {
-    "P": 18050.08,
-    "R1": 18128.82,
-    "S1": 17912.62,
-    "R2": 18266.28,
-    "S2": 17833.88,
-    "R3": 18345.02,
-    "S3": 17696.41,
-    "cprTop": 18079.45,
-    "cprBottom": 18020.72,
-    "cprWidthPct": 0.33
+    "P": 17981.97,
+    "R1": 18130.68,
+    "S1": 17894.63,
+    "R2": 18218.02,
+    "S2": 17745.92,
+    "R3": 18366.73,
+    "S3": 17658.58,
+    "cprTop": 18012.66,
+    "cprBottom": 17951.28,
+    "cprWidthPct": 0.34
    },
-   "atr": 222.5,
+   "atr": 223.47,
    "hi52": 18500.95,
    "lo52": 14804.55
   },
@@ -821,15 +821,10 @@
   "name": "BSE Sensex",
   "short": "Sensex",
   "kind": "index",
-  "last": 83839.7734,
-  "lastDate": "2026-12-10",
-  "dayPct": -0.8,
+  "last": 84605.1875,
+  "lastDate": "2026-12-11",
+  "dayPct": 0.91,
   "series": [
-   {
-    "d": "2026-11-11",
-    "c": 81879.3984,
-    "p": 0.95
-   },
    {
     "d": "2026-11-12",
     "c": 81911.0078,
@@ -929,29 +924,34 @@
     "d": "2026-12-10",
     "c": 83839.7734,
     "p": -0.8
+   },
+   {
+    "d": "2026-12-11",
+    "c": 84605.1875,
+    "p": 0.91
    }
   ],
-  "monthPct": 3.37,
+  "monthPct": 3.33,
   "tech": {
-   "asOf": "2026-12-10",
-   "close": 83839.77,
+   "asOf": "2026-12-11",
+   "close": 84605.19,
    "rows": [
     {
      "name": "20-day EMA",
-     "value": 82831.98,
-     "reading": "Price 1.2% above",
+     "value": 83000.86,
+     "reading": "Price 1.9% above",
      "signal": "bull"
     },
     {
      "name": "50-day EMA",
-     "value": 79992.81,
-     "reading": "Price 4.8% above",
+     "value": 80173.69,
+     "reading": "Price 5.5% above",
      "signal": "bull"
     },
     {
      "name": "200-day EMA",
-     "value": 78201.41,
-     "reading": "Price 7.2% above",
+     "value": 78264.38,
+     "reading": "Price 8.1% above",
      "signal": "bull"
     },
     {
@@ -962,14 +962,14 @@
     },
     {
      "name": "RSI (14)",
-     "value": 60.9,
-     "reading": "Bullish momentum (falling)",
+     "value": 64.2,
+     "reading": "Bullish momentum (rising)",
      "signal": "bull"
     },
     {
      "name": "MACD (12, 26, 9)",
-     "value": -268.79,
-     "reading": "MACD below signal line, histogram growing.",
+     "value": -258.09,
+     "reading": "MACD below signal line, histogram shrinking.",
      "signal": "bear"
     },
     {
@@ -980,20 +980,20 @@
     },
     {
      "name": "Bollinger band (20, 2)",
-     "value": "81,441 to 85,429",
-     "reading": "Price at 60% of the band; band width 4.8%",
+     "value": "81,642 to 85,496",
+     "reading": "Price at 77% of the band; band width 4.6%",
      "signal": "neutral"
     },
     {
      "name": "ATR (14)",
-     "value": 1108.53,
-     "reading": "Average daily range about 1.32% (1,109 points)",
+     "value": 1128.71,
+     "reading": "Average daily range about 1.33% (1,129 points)",
      "signal": "neutral"
     },
     {
      "name": "52-week range",
      "value": "71,293 to 85,884",
-     "reading": "2.4% below the high, 17.6% above the low",
+     "reading": "1.5% below the high, 18.7% above the low",
      "signal": "neutral"
     }
    ],
@@ -1002,18 +1002,18 @@
    "bull": 6,
    "bear": 1,
    "pivots": {
-    "P": 84145.74,
-    "R1": 84498.76,
-    "S1": 83486.75,
-    "R2": 85157.75,
-    "S2": 83133.72,
-    "R3": 85510.78,
-    "S3": 82474.73,
-    "cprTop": 84298.72,
-    "cprBottom": 83992.76,
-    "cprWidthPct": 0.36
+    "P": 84210.34,
+    "R1": 85103.23,
+    "S1": 83712.3,
+    "R2": 85601.28,
+    "S2": 82819.41,
+    "R3": 86494.17,
+    "S3": 82321.36,
+    "cprTop": 84407.77,
+    "cprBottom": 84012.92,
+    "cprWidthPct": 0.47
    },
-   "atr": 1108.53,
+   "atr": 1128.71,
    "hi52": 85883.5,
    "lo52": 71292.88
   },
@@ -1025,15 +1025,10 @@
   "name": "India VIX",
   "short": "India VIX",
   "kind": "vol",
-  "last": 14.52,
-  "lastDate": "2026-12-10",
-  "dayPct": 0.48,
+  "last": 14.85,
+  "lastDate": "2026-12-11",
+  "dayPct": 2.27,
   "series": [
-   {
-    "d": "2026-11-11",
-    "c": 17.56,
-    "p": 0.8
-   },
    {
     "d": "2026-11-12",
     "c": 16.62,
@@ -1133,35 +1128,40 @@
     "d": "2026-12-10",
     "c": 14.52,
     "p": 0.48
+   },
+   {
+    "d": "2026-12-11",
+    "c": 14.85,
+    "p": 2.27
    }
   ],
-  "monthPct": -16.65,
+  "monthPct": -15.43,
   "tech": {
-   "asOf": "2026-12-10",
-   "close": 14.52,
+   "asOf": "2026-12-11",
+   "close": 14.85,
    "rows": [
     {
      "name": "20-day average",
-     "value": 15.89,
+     "value": 15.8,
      "reading": "VIX is below its 20-day average",
      "signal": "neutral"
     },
     {
      "name": "RSI (14)",
-     "value": 40.3,
+     "value": 43.7,
      "reading": "Normal range",
      "signal": "neutral"
     },
     {
      "name": "Bollinger band (20, 2)",
-     "value": "13.95 to 17.84",
+     "value": "13.84 to 17.77",
      "reading": "Inside the bands",
      "signal": "neutral"
     }
    ],
    "score": 0,
    "verdict": "Volatility gauge",
-   "atr": 1.55,
+   "atr": 1.53,
    "hi52": 28.91,
    "lo52": 8.86
   },
