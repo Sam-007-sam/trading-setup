@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-16",
+ "windowLabel": "Wed 16 Dec 2026, refreshed 10:14 AM IST. Covers the previous close to now",
+ "bias": {
+  "score": -0.64,
+  "label": "Bearish tilt",
+  "summary": "Rule-based read: risk assets moved -1.28% on average overnight and Brent moved -2.72%. Add an Anthropic API key for a written analysis with news."
+ },
+ "keyStats": [
+  {
+   "label": "GIFT Nifty (pre-open)",
+   "value": "—",
+   "dir": "flat"
+  },
+  {
+   "label": "Nifty 50 close",
+   "value": "25,931.50",
+   "change": "+0.04%",
+   "dir": "up"
+  },
+  {
+   "label": "Bank Nifty close",
+   "value": "64,391.65",
+   "change": "-0.25%",
+   "dir": "down"
+  },
+  {
+   "label": "India VIX",
+   "value": "14.97",
+   "change": "+0.81%",
+   "dir": "down"
+  },
+  {
+   "label": "FII net (15-Dec-2026)",
+   "value": "₹1,068 cr",
+   "change": "DII ₹-2,476 cr",
+   "dir": "up"
+  },
+  {
+   "label": "USD/INR",
+   "value": "92.14",
+   "change": "-0.05%",
+   "dir": "up"
+  },
+  {
+   "label": "Brent crude",
+   "value": "82.47",
+   "change": "-2.72%",
+   "dir": "up"
+  },
+  {
+   "label": "US 10Y yield",
+   "value": "4.839",
+   "change": "-0.41%",
+   "dir": "up"
+  }
+ ],
+ "global": [
+  {
+   "group": "US (last close)",
+   "name": "Dow Jones",
+   "value": "47,713.51",
+   "chg": -1.62
+  },
+  {
+   "group": "US (last close)",
+   "name": "S&P 500",
+   "value": "6,893.46",
+   "chg": -1.3
+  },
+  {
+   "group": "US (last close)",
+   "name": "Nasdaq Composite",
+   "value": "23,106.43",
+   "chg": -0.87
+  },
+  {
+   "group": "US (last close)",
+   "name": "CBOE VIX",
+   "value": "25.40",
+   "chg": 3.21
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Nikkei 225",
+   "value": "58,086",
+   "chg": -1.02
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Hang Seng",
+   "value": "21,943",
+   "chg": -1.74
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Kospi",
+   "value": "5,056",
+   "chg": -1.47
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "Shanghai",
+   "value": "3,632",
+   "chg": -0.01
+  },
+  {
+   "group": "Asia (this morning)",
+   "name": "ASX 200",
+   "value": "8,732",
+   "chg": -1.5
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "DAX",
+   "value": "25,358.32",
+   "chg": 0.17
+  },
+  {
+   "group": "Europe (last close)",
+   "name": "FTSE 100",
+   "value": "10,757.70",
+   "chg": -0.31
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Brent crude ($/bbl)",
+   "value": "82.47",
+   "chg": -2.72
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "WTI crude ($/bbl)",
+   "value": "76.62",
+   "chg": -1.16
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Gold ($/oz)",
+   "value": "3,708",
+   "chg": 0.5
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US dollar index",
+   "value": "106.00",
+   "chg": 0.07
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "USD/INR",
+   "value": "92.14",
+   "chg": -0.05
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "US 10Y yield (%)",
+   "value": "4.839",
+   "chg": -0.41
+  },
+  {
+   "group": "Commodities & FX",
+   "name": "Bitcoin ($)",
+   "value": "44,888",
+   "chg": -1.77
+  }
+ ],
+ "globalNote": "Asia levels are early-morning readings and keep moving until their close.",
+ "india": {
+  "recap": "Nifty 50 closed at 25,931.50 (+0.04%) on 2026-12-14, and Bank Nifty at 64,391.65 (-0.25%). 4 of 10 sector indices rose; Realty led (+1.46%) and PSU Bank lagged (-2.59%).",
+  "sectors": [
+   {
+    "name": "Realty",
+    "chg": 1.46
+   },
+   {
+    "name": "Pharma",
+    "chg": 1.32
+   },
+   {
+    "name": "Metal",
+    "chg": 0.3
+   },
+   {
+    "name": "Financial Svcs",
+    "chg": 0.2
+   },
+   {
+    "name": "Auto",
+    "chg": -0.09
+   },
+   {
+    "name": "Energy",
+    "chg": -0.12
+   },
+   {
+    "name": "Bank",
+    "chg": -0.25
+   },
+   {
+    "name": "FMCG",
+    "chg": -0.71
+   },
+   {
+    "name": "IT",
+    "chg": -0.74
+   },
+   {
+    "name": "PSU Bank",
+    "chg": -2.59
+   }
+  ],
+  "gainers": [],
+  "losers": []
+ },
+ "flows": {
+  "dii": -2475.95,
+  "fii": 1068.2,
+  "date": "15-Dec-2026"
+ },
+ "levels": {
+  "support": [
+   25804,
+   25677
+  ],
+  "resistance": [
+   26053,
+   26174
+  ],
+  "note": "Classic pivot levels from the last session (pivot 25,925). See the Indicators tab for the full picture."
+ },
+ "options": {
+  "asOf": "10:14 AM IST, 16 Dec",
+  "nifty": {
+   "pcr": 0.73,
+   "maxPain": 25800,
+   "callWall": 26000,
+   "putWall": 25800,
+   "expiry": "22-Dec-2026"
+  },
+  "banknifty": {
+   "pcr": 0.78,
+   "maxPain": 64000,
+   "callWall": 66000,
+   "putWall": 64000,
+   "expiry": "29-Dec-2026"
+  }
+ },
+ "news": [
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Nifty's next bull run? ICICI Direct flags key signals for 2027",
+   "body": "The Nifty is nearing the end of a 26-month consolidation phase, according to ICICI Direct."
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Acme Solar Holdings among 5 stocks that dropped below their VWAPs",
+   "body": "​VWAP represents a stock’s average traded price during the day, weighted by volume. A close below VWAP indicates that the stock ended the session below its volume-weighted average price."
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Jubilant FoodWorks among 6 stocks showing RSI trending up",
+   "body": "Six Nifty500 stocks featured in StockEdge's RSI Trending Up scan on December 16, signalling strengthening price momentum after their RSI crossed above 50."
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates",
+   "body": ""
+  },
+  {
+   "cat": "Economic Times Markets",
+   "impact": "neu",
+   "title": "Negative Breakout: These 8 stocks closed below their 200-DMAs",
+   "body": "Eight Nifty500 stocks closed below their 200-day moving averages on December 15, signalling weakness in their long-term price trends, according to StockEdge technical scan data."
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+   "body": " Grasim Industries, Bharti Airtel, Nestle India, Maruti Suzuki and HCL Technologies were the biggest Nifty gainers, while losers included Sun Pharma, BPCL, Reliance Industries, MM and Hindalco Industries"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+   "body": " Analysts expect the market to maintain the bullish undertone as elections and corporate earnings season continue"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
+   "body": " Broader markets outperformed benchmarks, with the BSE Midcap and BSE Smallcap rising up to 0.9 percent"
+  },
+  {
+   "cat": "Moneycontrol Market Reports",
+   "impact": "neu",
+   "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+   "body": " India VIX, which measures near-term volatility saw a sharp fall of 18 percent to trade around 10.42"
+  }
+ ],
+ "watch": [],
+ "watchNotes": {},
+ "events": [],
+ "sources": [
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com"
+  },
+  {
+   "name": "NSE India",
+   "url": "https://www.nseindia.com"
+  }
+ ],
+ "compiledNote": "Generated automatically at 10:14 AM IST."
+}
